@@ -7,7 +7,7 @@ const getUsersList = () => {
       { id: 'usr-1', employeeId: 'TF-IND-101', username: 'admin', password: 'password123', name: 'Arjun Singhania', email: 'admin@teamflow.in', role: 'ROLE_ADMIN', roles: ['ROLE_ADMIN'], department: 'Engineering', status: 'Approved' },
       { id: 'usr-2', employeeId: 'TF-IND-102', username: 'manager', password: 'password123', name: 'Sneha Roy', email: 'manager@teamflow.in', role: 'ROLE_MANAGER', roles: ['ROLE_MANAGER'], department: 'Product', status: 'Approved' },
       { id: 'usr-3', employeeId: 'TF-IND-103', username: 'employee', password: 'password123', name: 'Ananya Sharma', email: 'employee@teamflow.in', role: 'ROLE_EMPLOYEE', roles: ['ROLE_EMPLOYEE'], department: 'Engineering', status: 'Approved' },
-      { id: 'usr-faisal', employeeId: 'TF-IND-107', username: 'faisal', password: 'password123', name: 'Faisal Khan', email: 'kingkhan7863030@gmail.com', alternateEmails: ['faisalkhan7863030@gmail.com', 'faisal@gmail.com'], role: 'ROLE_EMPLOYEE', roles: ['ROLE_EMPLOYEE'], department: 'Engineering', designation: 'Software Engineer', status: 'Approved' },
+      { id: 'usr-vaibhav', employeeId: 'TF-IND-107', username: 'vaibhav', password: 'password123', name: 'Vaibhav Pandey', email: 'vp633668@gmail.com', alternateEmails: ['vaibhav@smartwork.in'], role: 'ROLE_EMPLOYEE', roles: ['ROLE_EMPLOYEE'], department: 'Engineering', designation: 'Software Engineer', status: 'Approved' },
     ];
   } else {
     // Ensure existing seed users have Approved status and default password/employeeId
@@ -15,7 +15,7 @@ const getUsersList = () => {
       if (!u.status) u.status = 'Approved';
       if (!u.password) u.password = 'password123';
       if (!u.employeeId) {
-        if (u.username === 'faisal') u.employeeId = 'TF-IND-107';
+        if (u.username === 'vaibhav') u.employeeId = 'TF-IND-107';
         else if (u.username === 'admin') u.employeeId = 'TF-IND-101';
         else if (u.username === 'manager') u.employeeId = 'TF-IND-102';
         else if (u.username === 'employee') u.employeeId = 'TF-IND-103';
@@ -67,7 +67,7 @@ const login = async (req, res, next) => {
       }
 
       const userRole = found.role || (found.roles && found.roles[0]) || (cleanUsername === 'admin' ? 'ROLE_ADMIN' : 'ROLE_EMPLOYEE');
-      const assignedEmpId = found.employeeId || (found.username === 'faisal' ? 'TF-IND-107' : found.username === 'admin' ? 'TF-IND-101' : 'TF-IND-100');
+      const assignedEmpId = found.employeeId || (found.username === 'vaibhav' ? 'TF-IND-107' : found.username === 'admin' ? 'TF-IND-101' : 'TF-IND-100');
 
       return res.status(200).json({
         id: found.id || found._id || 'usr-' + Date.now(),

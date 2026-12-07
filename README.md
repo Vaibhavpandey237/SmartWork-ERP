@@ -6,7 +6,7 @@
 
 SmartWork ERP is a web-based Employee, Project & Task Management System designed to simplify employee management, task assignment, and project tracking. It also demonstrates concepts covered in the React, Node.js, Express.js, and MongoDB syllabus.
 
-Project Live link-https://team-flow-73j6rnfio-faisalkhan-fks-projects.vercel.app/dashboard
+Repository: https://github.com/Vaibhavpandey237/SmartWork-ERP
 
 ## ✨ Features
 
@@ -155,9 +155,9 @@ The objective of SmartWork ERP is to improve employee management, simplify task 
 
 ## 👨‍💻 Author
 
-**Faisal Khan**
+**Vaibhav Pandey**
 
-GitHub: [faisalkhan-fk](https://github.com/faisalkhan-fk)
+GitHub: [Vaibhavpandey237](https://github.com/Vaibhavpandey237)
 
 ## 📄 License
 

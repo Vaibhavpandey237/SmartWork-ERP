@@ -34,13 +34,12 @@
       "employeeId": "TF-IND-103"
     },
     {
-      "id": "usr-faisal",
-      "username": "faisal",
-      "name": "Faisal Khan",
-      "email": "kingkhan7863030@gmail.com",
+      "id": "usr-vaibhav",
+      "username": "vaibhav",
+      "name": "Vaibhav Pandey",
+      "email": "vp633668@gmail.com",
       "alternateEmails": [
-        "faisalkhan7863030@gmail.com",
-        "faisal@gmail.com"
+        "vaibhav@smartwork.in"
       ],
       "password": "password123",
       "role": "ROLE_EMPLOYEE",
@@ -218,11 +217,10 @@
     {
       "_id": "66a000000000000000000007",
       "employeeId": "TF-IND-107",
-      "name": "Faisal Khan",
-      "email": "kingkhan7863030@gmail.com",
+      "name": "Vaibhav Pandey",
+      "email": "vp633668@gmail.com",
       "alternateEmails": [
-        "faisalkhan7863030@gmail.com",
-        "faisal@gmail.com"
+        "vaibhav@smartwork.in"
       ],
       "department": "Engineering",
       "role": "Software Engineer",
@@ -293,7 +291,7 @@
       "priority": "High",
       "status": "In Progress",
       "completionPercentage": 40,
-      "leadEmployee": "Faisal Khan",
+      "leadEmployee": "Vaibhav Pandey",
       "deadline": "2027-03-15T23:59:59.000Z"
     }
   ],
@@ -340,7 +338,7 @@
       "title": "Real-time Telemetry Dashboard & PDF Export API",
       "description": "Implement live analytics endpoints and multi-format report exports for Airtel Digital.",
       "projectCode": "PRJ-AIRTEL",
-      "assignedTo": "Faisal Khan",
+      "assignedTo": "Vaibhav Pandey",
       "priority": "High",
       "status": "In Progress",
       "estimatedHours": 10,
@@ -362,7 +360,7 @@
     {
       "_id": "att-dec-107",
       "employeeId": "TF-IND-107",
-      "employeeName": "Faisal Khan",
+      "employeeName": "Vaibhav Pandey",
       "department": "Engineering",
       "date": "2026-12-04",
       "checkIn": "09:12:30 IST",
@@ -419,7 +417,7 @@
     {
       "_id": "lv-dec-107",
       "employeeId": "TF-IND-107",
-      "employeeName": "Faisal Khan",
+      "employeeName": "Vaibhav Pandey",
       "department": "Engineering",
       "leaveType": "Casual Leave",
       "startDate": "2026-12-14",
@@ -466,7 +464,7 @@
     },
     {
       "id": "notif-2",
-      "message": "Leave application from Faisal Khan (14–15 Dec) is pending HR approval.",
+      "message": "Leave application from Vaibhav Pandey (14–15 Dec) is pending HR approval.",
       "type": "HR",
       "read": true,
       "createdAt": "2026-12-03T11:25:00.000Z"
