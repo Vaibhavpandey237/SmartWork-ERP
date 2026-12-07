@@ -366,11 +366,11 @@ const forgotPassword = async (req, res, next) => {
     if (user.username) resetTokens[user.username.toLowerCase()] = tokenPayload;
     resetTokens[rawEmail] = tokenPayload;
 
-    const emailSubject = `🔐 TeamFlow ERP - Your Password Reset Verification Code: ${otp}`;
+    const emailSubject = `🔐 SmartWork ERP - Your Password Reset Verification Code: ${otp}`;
     const emailHtml = `
       <div style="font-family: Arial, sans-serif; max-width: 540px; margin: 0 auto; padding: 24px; border: 1px solid #e2e8f0; border-radius: 12px; background-color: #ffffff;">
         <div style="text-align: center; margin-bottom: 20px;">
-          <h2 style="color: #2563eb; margin: 0;">TeamFlow ERP</h2>
+          <h2 style="color: #2563eb; margin: 0;">SmartWork ERP</h2>
           <p style="color: #64748b; font-size: 13px; margin: 4px 0 0 0;">Enterprise Identity & Security</p>
         </div>
         <p style="color: #334155; font-size: 15px;">Hello <strong>${user.name}</strong>,</p>
@@ -388,7 +388,7 @@ const forgotPassword = async (req, res, next) => {
         </p>
         <hr style="border: none; border-top: 1px solid #f1f5f9; margin: 20px 0;" />
         <p style="color: #94a3b8; font-size: 11px; text-align: center; margin: 0;">
-          TeamFlow Technologies India Pvt. Ltd. | DLF Cyber City, Gurugram
+          SmartWork Technologies India Pvt. Ltd. | DLF Cyber City, Gurugram
         </p>
       </div>
     `;
@@ -400,7 +400,7 @@ const forgotPassword = async (req, res, next) => {
         const senderEmail = (process.env.EMAIL_USER || process.env.SMTP_USER || 'no-reply@teamflow.in').trim();
         await transporter.sendMail({
           from: {
-            name: 'TeamFlow ERP',
+            name: 'SmartWork ERP',
             address: senderEmail,
           },
           replyTo: senderEmail,

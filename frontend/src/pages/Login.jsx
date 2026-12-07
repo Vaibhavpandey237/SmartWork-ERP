@@ -66,7 +66,7 @@ export default function Login() {
             <Layers size={28} />
           </div>
           <h1 style={{ fontSize: '1.65rem', fontWeight: 800, color: '#0f172a', margin: 0, letterSpacing: '-0.02em' }}>
-            TeamFlow ERP
+            SmartWork ERP
           </h1>
           <p style={{ fontSize: '0.875rem', color: '#64748b', marginTop: '4px' }}>
             Enterprise Resource Planning & Operations

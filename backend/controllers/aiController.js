@@ -1,7 +1,7 @@
 const { memoryStore } = require('./employeeController');
 
 /**
- * Intelligent Enterprise AI Assistant for TeamFlow ERP
+ * Intelligent Enterprise AI Assistant for SmartWork ERP
  * Dynamically queries workforce, payroll, client deliverables, leave policies, and telemetry.
  */
 const askAI = async (req, res, next) => {
@@ -30,7 +30,7 @@ const askAI = async (req, res, next) => {
       const sickLeaves = leaves.filter((l) => (l.leaveType || '').toLowerCase().includes('sick'));
       const pendingSick = sickLeaves.filter((l) => l.status === 'PENDING');
       
-      response = `🏥 **TeamFlow Sick Leave Policy & Status:**\n` +
+      response = `🏥 **SmartWork Sick Leave Policy & Status:**\n` +
         `• **Annual Allowance:** All full-time employees are entitled to **10 days of paid Sick Leave** per year (average 7 days remaining for employees this cycle).\n` +
         `• **Policy Guidelines:** A registered medical practitioner's certificate is required if sick leave exceeds 2 consecutive days.\n` +
         (pendingSick.length > 0
@@ -239,7 +239,7 @@ const askAI = async (req, res, next) => {
       lower.includes('help') ||
       lower.includes('kya kar')
     ) {
-      response = `👋 **Hello! I am your TeamFlow Enterprise AI Assistant.**\n\n` +
+      response = `👋 **Hello! I am your SmartWork Enterprise AI Assistant.**\n\n` +
         `I am continuously synchronized with our corporate databases and can help you with:\n` +
         `1. 🌴 **Leave Policies:** Ask *"What about sick leave?"*, *"Who is on leave?"*, or *"Casual leave policy"*.\n` +
         `2. 👤 **Employee Profiles:** Ask *"Who is Arjun Singhania?"* or *"Tell me about Sneha Roy"*.\n` +
@@ -249,7 +249,7 @@ const askAI = async (req, res, next) => {
 
     // 14. DEFAULT CONTEXTUAL FALLBACK
     } else {
-      response = `🤖 **TeamFlow Intelligence Report for:** *"${q}"*\n\n` +
+      response = `🤖 **SmartWork Intelligence Report for:** *"${q}"*\n\n` +
         `I analyzed your query across our live ERP telemetry:\n` +
         `• **Workforce Status:** ${emps.length} active engineers (100% headcount accounted).\n` +
         `• **Active Deliverables:** 3 enterprise contracts (Tata Digital, Reliance Retail, HDFC Bank) with ₹1.08 Cr value.\n` +

@@ -8,7 +8,7 @@ const AppContext = createContext();
 const initialTaskState = {
   tasks: [],
   notifications: [
-    { id: 1, type: 'info', message: 'Welcome to TeamFlow ERP! MERN Syllabus Unit 1-5 active.' },
+    { id: 1, type: 'info', message: 'Welcome to SmartWork ERP! MERN Syllabus Unit 1-5 active.' },
   ],
   stats: {
     totalEmployees: 5,

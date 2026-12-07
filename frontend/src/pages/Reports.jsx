@@ -278,7 +278,7 @@ export default function Reports() {
     try {
       setLoading(true);
       const filename = `enterprise_audit_${new Date().toISOString().slice(0, 10)}.txt`;
-      const content = `==========================================================\nTEAMFLOW ERP - CORPORATE AUDIT & STATUTORY ROSTER\nGenerated On: ${new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' })} IST\nOrganization: TeamFlow Technologies India Pvt. Ltd.\nCIN: U72200HR2024PTC098765 | GSTIN: 06AAACT9876Q1Z2\n==========================================================\n\n1. INDIAN WORKFORCE & PAYROLL TELEMETRY:\n- Total On-Roll Engineers: 5\n- Annual Payroll Outlay (CTC): ₹62,70,000 (₹62.70 Lakhs)\n- Statutory Deductions: Employee PF (12%), Professional Tax (₹200), TDS\n\n2. ACTIVE CLIENT INITIATIVES:\n- PRJ-TATA: Cloud ERP Enterprise Migration (Tata Digital Ltd.) - ₹45,00,000\n- PRJ-RELIANCE: NextGen Retail Design System (Reliance Retail) - ₹28,00,000\n- PRJ-HDFC: Digital Banking KYC Onboarding Portal (HDFC Bank) - ₹35,00,000\n\n3. TECH HUB OFFICES:\n- Headquarters: Tower B, Cyber City, Gurugram, Haryana\n- Branches: Bengaluru, Hyderabad, Noida, Mumbai\n\nVerified By: Arjun Singhania, Lead Architect & System Admin\n==========================================================\n`;
+      const content = `==========================================================\nSMARTWORK ERP - CORPORATE AUDIT & STATUTORY ROSTER\nGenerated On: ${new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' })} IST\nOrganization: SmartWork Technologies India Pvt. Ltd.\nCIN: U72200HR2024PTC098765 | GSTIN: 06AAACT9876Q1Z2\n==========================================================\n\n1. INDIAN WORKFORCE & PAYROLL TELEMETRY:\n- Total On-Roll Engineers: 5\n- Annual Payroll Outlay (CTC): ₹62,70,000 (₹62.70 Lakhs)\n- Statutory Deductions: Employee PF (12%), Professional Tax (₹200), TDS\n\n2. ACTIVE CLIENT INITIATIVES:\n- PRJ-TATA: Cloud ERP Enterprise Migration (Tata Digital Ltd.) - ₹45,00,000\n- PRJ-RELIANCE: NextGen Retail Design System (Reliance Retail) - ₹28,00,000\n- PRJ-HDFC: Digital Banking KYC Onboarding Portal (HDFC Bank) - ₹35,00,000\n\n3. TECH HUB OFFICES:\n- Headquarters: Tower B, Cyber City, Gurugram, Haryana\n- Branches: Bengaluru, Hyderabad, Noida, Mumbai\n\nVerified By: Arjun Singhania, Lead Architect & System Admin\n==========================================================\n`;
 
       await axios.post('/api/node-fs/write', { filename, content });
       showToast(`Export '${filename}' generated successfully!`);
@@ -707,7 +707,7 @@ export default function Reports() {
             {/* PDF Header Letterhead */}
             <div style={{ borderBottom: '2px solid #2563eb', paddingBottom: '1.25rem', marginBottom: '1.5rem', display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
               <div>
-                <div style={{ fontSize: '1.6rem', fontWeight: 800, color: '#0f172a' }}>TeamFlow Technologies India Pvt. Ltd.</div>
+                <div style={{ fontSize: '1.6rem', fontWeight: 800, color: '#0f172a' }}>SmartWork Technologies India Pvt. Ltd.</div>
                 <div style={{ fontSize: '0.85rem', color: '#64748b', marginTop: '4px' }}>
                   Tower B, 6th Floor, DLF Cyber City, Gurugram, Haryana - 122002 | CIN: U72200HR2024PTC098765
                 </div>
@@ -754,7 +754,7 @@ export default function Reports() {
 
             {/* Footer Sign-off */}
             <div style={{ marginTop: '2.5rem', paddingTop: '1.25rem', borderTop: '1px solid #e2e8f0', display: 'flex', justifyContent: 'space-between', fontSize: '0.75rem', color: '#64748b' }}>
-              <div>System Certified by: <strong>TeamFlow ERP Engine v2.0</strong></div>
+              <div>System Certified by: <strong>SmartWork ERP Engine v2.0</strong></div>
               <div>Confidential Corporate Records • Internal Statutory Use Only</div>
             </div>
           </div>

@@ -417,7 +417,7 @@ export default function SalarySlip() {
             </h2>
 
             <p style={{ color: '#475569', fontSize: '0.9rem', lineHeight: 1.6, margin: '0 0 1.5rem 0' }}>
-              Under TeamFlow ERP Privacy Rules, employees are strictly authorized to view only their <strong>own</strong> personal salary slip.
+              Under SmartWork ERP Privacy Rules, employees are strictly authorized to view only their <strong>own</strong> personal salary slip.
               You are logged in as <strong style={{ color: '#0f172a' }}>{currentUser?.name || currentUser?.username}</strong> ({currentUser?.role === 'ROLE_EMPLOYEE' ? 'Employee' : 'User'}).
             </p>
 
@@ -520,7 +520,7 @@ export default function SalarySlip() {
           }}>
             <div>
               <div style={{ fontSize: '1.5rem', fontWeight: 800, color: '#0f172a', letterSpacing: '-0.02em' }}>
-                TeamFlow Technologies India Pvt. Ltd.
+                SmartWork Technologies India Pvt. Ltd.
               </div>
               <p style={{ fontSize: '0.8rem', color: '#64748b', margin: '4px 0 0 0', lineHeight: 1.4 }}>
                 Tower B, 6th Floor, DLF Cyber City, Gurugram, Haryana - 122002<br />
@@ -731,7 +731,7 @@ export default function SalarySlip() {
           {/* Statutory Sign-off */}
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: '2.5rem', paddingTop: '1.5rem', borderTop: '1px dashed #cbd5e1', fontSize: '0.75rem', color: '#64748b' }}>
             <div>
-              * Note: This is an electronically generated salary slip authorized by TeamFlow ERP. No physical signature required.
+              * Note: This is an electronically generated salary slip authorized by SmartWork ERP. No physical signature required.
             </div>
             <div style={{ textAlign: 'right', fontWeight: 600 }}>
               Authorized Signatory<br />

@@ -53,7 +53,7 @@ export default function ForgotPassword() {
       >
         <div style={{ textAlign: 'center', marginBottom: '1.5rem' }}>
           <h2 style={{ fontSize: '1.875rem', fontWeight: 800, color: '#1e40af', margin: 0 }}>
-            TeamFlow ERP
+            SmartWork ERP
           </h2>
           <p style={{ marginTop: '0.5rem', fontSize: '0.875rem', fontWeight: 600, color: '#374151' }}>
             Forgot Password
@@ -61,7 +61,7 @@ export default function ForgotPassword() {
         </div>
 
         <p style={{ fontSize: '0.875rem', color: '#4b5563', marginBottom: '1.5rem', textAlign: 'center' }}>
-          Enter the email associated with your TeamFlow ERP account.
+          Enter the email associated with your SmartWork ERP account.
         </p>
 
         {error && (
@@ -110,7 +110,7 @@ export default function ForgotPassword() {
                 backgroundColor: '#ffffff'
               }}
               type="email"
-              placeholder="e.g. john@teamflow.in" 
+              placeholder="e.g. john@smartwork.in" 
               value={email} 
               onChange={e => setEmail(e.target.value)} 
               required 

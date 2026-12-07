@@ -9,7 +9,7 @@ export default function AI() {
     {
       id: 1,
       sender: 'ai',
-      text: 'Hello! I am your TeamFlow Enterprise AI Assistant. How can I help you analyze workforce productivity, project timelines, or department budgets today?',
+      text: 'Hello! I am your SmartWork Enterprise AI Assistant. How can I help you analyze workforce productivity, project timelines, or department budgets today?',
       time: 'Just now',
     },
   ]);
@@ -190,7 +190,7 @@ export default function AI() {
           <div style={{ padding: '1rem 1.5rem', borderTop: '1px solid #e2e8f0', display: 'flex', gap: '8px' }}>
             <input
               type="text"
-              placeholder="Ask TeamFlow AI about employees, projects, or tasks..."
+              placeholder="Ask SmartWork AI about employees, projects, or tasks..."
               value={inputPrompt}
               onChange={(e) => setInputPrompt(e.target.value)}
               onKeyDown={(e) => { if (e.key === 'Enter') handleSend(); }}

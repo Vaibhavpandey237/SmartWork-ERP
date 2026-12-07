@@ -40,7 +40,7 @@ app.use(requestLogger);
 // System Health API
 app.get('/api/health', (req, res) => {
   res.status(200).json({
-    project: 'TeamFlow ERP',
+    project: 'SmartWork ERP',
     version: '2.0.0',
     status: 'ONLINE',
     database: getDbStatus(),
@@ -66,7 +66,7 @@ app.use(errorHandler);
 
 app.listen(PORT, () => {
   console.log(`=======================================================`);
-  console.log(`  🚀 TeamFlow ERP Server running on http://localhost:${PORT}`);
+  console.log(`  🚀 SmartWork ERP Server running on http://localhost:${PORT}`);
   console.log(`=======================================================`);
 });
 

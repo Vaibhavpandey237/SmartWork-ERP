@@ -45,7 +45,7 @@ export default function Sidebar() {
     {
       category: 'INTELLIGENCE',
       items: [
-        { to: '/ai', label: 'TeamFlow AI Assistant', icon: Sparkles, badge: 'Smart' },
+        { to: '/ai', label: 'SmartWork AI Assistant', icon: Sparkles, badge: 'Smart' },
         { to: '/reports', label: 'Reports & Export', icon: FileSpreadsheet },
       ],
     },
@@ -95,7 +95,7 @@ export default function Sidebar() {
           </div>
           <div>
             <div style={{ fontSize: '1.15rem', fontWeight: 800, letterSpacing: '-0.02em', color: '#ffffff' }}>
-              TeamFlow <span style={{ color: '#06b6d4' }}>ERP</span>
+              SmartWork <span style={{ color: '#06b6d4' }}>ERP</span>
             </div>
             <div style={{ fontSize: '0.65rem', color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.06em', fontWeight: 600 }}>
               Enterprise Cloud v2.4

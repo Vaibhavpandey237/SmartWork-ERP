@@ -370,7 +370,7 @@ export default function Signup() {
               type="email"
               name="email"
               required
-              placeholder="e.g. rahul@teamflow.in"
+              placeholder="e.g. rahul@smartwork.in"
               value={formData.email}
               onChange={handleChange}
               style={{
@@ -522,7 +522,7 @@ export default function Signup() {
             fontSize: '0.875rem',
             color: '#64748b',
           }}>
-            Already registered on TeamFlow ERP?{' '}
+            Already registered on SmartWork ERP?{' '}
             <Link
               to="/login"
               style={{

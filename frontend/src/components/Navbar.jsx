@@ -50,7 +50,7 @@ export default function Navbar() {
       case '/projects': return 'Project Portfolio & Roadmaps';
       case '/tasks': return 'Sprint Kanban Operations';
       case '/leaves': return 'Leave Approval Hub';
-      case '/ai': return 'TeamFlow AI Intelligence';
+      case '/ai': return 'SmartWork AI Intelligence';
       case '/reports': return 'Reports & Analytics Center';
       default: return 'Overview';
     }
@@ -74,7 +74,7 @@ export default function Navbar() {
     }}>
       {/* Breadcrumb Path */}
       <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.85rem' }}>
-        <span style={{ color: '#64748b', fontWeight: 500 }}>TeamFlow</span>
+        <span style={{ color: '#64748b', fontWeight: 500 }}>SmartWork</span>
         <ChevronRight size={14} color="#94a3b8" />
         <span style={{ color: '#0f172a', fontWeight: 700 }}>{getPageTitle(location.pathname)}</span>
       </div>

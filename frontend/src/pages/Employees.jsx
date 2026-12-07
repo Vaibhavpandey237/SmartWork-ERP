@@ -1065,7 +1065,7 @@ export default function Employees() {
                       type="email"
                       name="email"
                       required
-                      placeholder="rahul@teamflow.in"
+                      placeholder="rahul@smartwork.in"
                       value={formData.email}
                       onChange={handleInputChange}
                       style={{ width: '100%', padding: '8px 12px', border: '1px solid #cbd5e1', borderRadius: '6px' }}

@@ -1,10 +1,10 @@
-# 🚀 TeamFlow ERP – Employee, Project & Task Management System
+# 🚀 SmartWork ERP – Employee, Project & Task Management System
 
 ### Full-Stack MERN Application | Academic Syllabus Project (Units 1–5)
 
 ## 📌 Project Overview
 
-TeamFlow ERP is a web-based Employee, Project & Task Management System designed to simplify employee management, task assignment, and project tracking. It also demonstrates concepts covered in the React, Node.js, Express.js, and MongoDB syllabus.
+SmartWork ERP is a web-based Employee, Project & Task Management System designed to simplify employee management, task assignment, and project tracking. It also demonstrates concepts covered in the React, Node.js, Express.js, and MongoDB syllabus.
 
 Project Live link-https://team-flow-73j6rnfio-faisalkhan-fks-projects.vercel.app/dashboard
 
@@ -42,7 +42,7 @@ Project Live link-https://team-flow-73j6rnfio-faisalkhan-fks-projects.vercel.app
 ## 📂 Project Structure
 
 ```text
-Team-Flow-ERP/
+SmartWork-ERP/
 ├── frontend/
 │   ├── src/
 │   │   ├── components/
@@ -73,8 +73,8 @@ Team-Flow-ERP/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/faisalkhan-fk/Team-Flow-ERP.git
-cd Team-Flow-ERP
+git clone https://github.com/Vaibhavpandey237/SmartWork-ERP.git
+cd SmartWork-ERP
 ```
 
 ### 2. Start the Backend
@@ -151,7 +151,7 @@ Frontend URL: `http://localhost:5173`
 
 ## 🎯 Project Objective
 
-The objective of TeamFlow ERP is to improve employee management, simplify task allocation, monitor project progress, and demonstrate practical implementation of full-stack web development concepts.
+The objective of SmartWork ERP is to improve employee management, simplify task allocation, monitor project progress, and demonstrate practical implementation of full-stack web development concepts.
 
 ## 👨‍💻 Author
 
