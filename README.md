@@ -153,6 +153,10 @@ Frontend URL: `http://localhost:5173`
 
 The objective of SmartWork ERP is to improve employee management, simplify task allocation, monitor project progress, and demonstrate practical implementation of full-stack web development concepts.
 
+## 📄 Documentation
+
+- **[Software Requirements Specification (SRS PDF)](./Software%20Requirements%20Specification/SmartWork_ERP_SRS.pdf)** — Complete academic SRS document (Web Development - II, CA222B).
+
 ## 👨‍💻 Author
 
 **Vaibhav Pandey**
