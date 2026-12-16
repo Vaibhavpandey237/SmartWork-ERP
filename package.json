@@ -1,0 +1,22 @@
+{
+  "name": "smartwork-erp",
+  "version": "2.0.0",
+  "description": "SmartWork ERP full-stack application root entry point",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.3.1",
+    "morgan": "^1.10.0",
+    "nodemailer": "^10.2.1"
+  }
+}
