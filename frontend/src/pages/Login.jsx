@@ -22,7 +22,9 @@ export default function Login() {
       localStorage.setItem('user', JSON.stringify(res.data));
       navigate('/dashboard');
     } catch (err) {
-      const msg = err.response?.data?.message || 'Invalid credentials. Please verify username and password.';
+      const msg =
+        err.response?.data?.message ||
+        `Unable to reach backend server (${err.message}). If the server is waking up on Render, wait 30 seconds and try again.`;
       const pending = err.response?.data?.status === 'Pending' || msg.toLowerCase().includes('pending');
       setIsPending(pending);
       setError(msg);
