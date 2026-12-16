@@ -155,6 +155,7 @@ The objective of SmartWork ERP is to improve employee management, simplify task 
 
 ## 📄 Documentation
 
+- **[Project Report (PDF)](./PROJECT%20REPORT/SmartWork_ERP_Project_Report.pdf)** — Complete 66-page academic project report (Web Development - II, CA222B).
 - **[Software Requirements Specification (SRS PDF)](./Software%20Requirements%20Specification/SmartWork_ERP_SRS.pdf)** — Complete academic SRS document (Web Development - II, CA222B).
 
 ## 👨‍💻 Author
